@@ -62,3 +62,6 @@ fi
 unset __conda_setup
 # <<< conda initialize <<<
 
+
+# opencode
+export PATH=/home/yashkarandikar/.opencode/bin:$PATH
