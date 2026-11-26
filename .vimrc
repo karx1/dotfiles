@@ -25,7 +25,6 @@ Plug 'spf13/vim-autoclose'
 Plug 'yegappan/lsp'
 Plug 'preservim/nerdtree'
 Plug 'ryanoasis/vim-devicons'
-Plug 'alx741/vim-rustfmt'
 Plug 'arcticicestudio/nord-vim'
 Plug 'vim-airline/vim-airline'
 Plug 'vim-airline/vim-airline-themes'
@@ -176,8 +175,8 @@ highlight link javaScopeDecl Statement
 highlight link javaType Type
 " highlight link javaDocTags PreProc
 
-" rustfmt settings
-let g:rustfmt_edition = '2024'
+" format rust on save via rust-analyzer (respects rustfmt.toml)
+autocmd BufWritePre *.rs LspFormat
 
 " prettier settings
 let g:prettier#autoformat = 1
